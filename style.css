@@ -4,31 +4,31 @@
 #SectionFeatures {
 }
 
-#SectionPatreon i {
+#SectionSkool i {
     font-size: 10rem;
 }
 
-#SectionPatreon .content {
+#SectionSkool .content {
     display: grid;
     grid-template-columns: 10rem 1fr;
     gap: 4rem 2rem;
     align-items: center;
 }
 
-#PatreonButton {
+#SkoolButton {
     grid-column: 1 / span 2;
     display: flex;
     justify-content: center;
 }
 
 @media (max-width: 600px) {
-    #SectionPatreon .content {
+    #SectionSkool .content {
         grid-template-columns: 1fr;
         justify-items: center;
         gap: 1rem;
     }
 
-    #PatreonButton {
+    #SkoolButton {
         grid-column: 1;
     }
 }
