@@ -118,18 +118,24 @@ sl-card [slot='footer'] {
 #DownloadCards {
     display: flex;
     justify-content: center;
+    gap: 1rem;
+}
+
+#DownloadCards sl-card {
+    flex: 1;
+    min-width: 0;
 }
 
 @media (max-width: 600px) {
-    /*#DownloadCards {
-			flex-direction: column;
-			flex-wrap: wrap;
-			gap: 1rem;
-		}
+    #DownloadCards {
+		flex-direction: column;
+		flex-wrap: wrap;
+		gap: 1rem;
+	}
 
-		#DownloadCards i {
-			font-size: 2rem;
-		}*/
+	#DownloadCards i {
+		font-size: 4rem;
+	}
 
     #DownloadCards sl-qr-code {
         display: none;
